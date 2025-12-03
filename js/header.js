@@ -127,7 +127,7 @@ document.write(`
 
     <div class="container">
 
-      <a class="navbar-brand" href="${BASE_URL}/"><img src="${BASE_URL}/img/cairo Tech Logo.png" style="width: 50px;" alt="Cairo Tech Logo"></a>
+      <a class="navbar-brand" href="${BASE_URL}/"><img src="img/cairo Tech Logo.png" style="width: 50px;" alt="Cairo Tech Logo"></a>
 
       
 
@@ -196,3 +196,4 @@ document.write(`
 // Set active nav item when DOM is loaded
 
 document.addEventListener("DOMContentLoaded", setActiveNav);
+
